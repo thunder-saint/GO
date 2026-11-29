@@ -26,9 +26,9 @@
      - }
   - u.printDetails(20)
   - }
-- Variadic function:
- - func funcName (variableName ...dataType) {
- - }
+- Variadic function: f
+	- func funcName (variableName ...dataType) {
+ 	- }
 ---
 
 # Internal Memory
