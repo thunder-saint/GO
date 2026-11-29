@@ -27,8 +27,8 @@
   - u.printDetails(20)
   - }
 - Variadic function: f
-	- func funcName (variableName ...dataType) {
- 	- }
+	- func funcName (variableName ...dataType) {}
+ 	- mainly passes Slice
 ---
 
 # Internal Memory
