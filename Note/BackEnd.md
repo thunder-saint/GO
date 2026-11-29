@@ -36,4 +36,12 @@
   - portion that is allocated for a function in here is called Stack Frame
 ---
 # Important Stuffs
-- Slice : has 3 things -> ptr, len, cap
+- Slice :
+  - has 3 things -> ptr, len, cap
+  - s := []int{1, 2,3} -> slice literal
+  - s := make([]typr, len, cap)
+  - s[i] is not allowed if i >= len
+  - var s[] int -> empty / nil slice
+  - slice underlying array rule: if len == cap and we need to add more elements
+    - if cap <= 1024, cap = 2 * cap
+    - else cap += 25% * cap 
