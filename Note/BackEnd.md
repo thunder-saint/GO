@@ -35,3 +35,5 @@
   - functions are called here
   - portion that is allocated for a function in here is called Stack Frame
 ---
+# Important Stuffs
+- Slice : has 3 things -> ptr, len, cap
