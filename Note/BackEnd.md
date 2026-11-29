@@ -28,8 +28,6 @@
   - }
 - Variadic function:
  - func funcName (variableName ...dataType) {
- 	- -------
-    - -------
  - }
 ---
 
