@@ -31,13 +31,6 @@
  	- mainly passes Slice
 ---
 
-# Internal Memory
-- Code Segment: holds all functions and constants
-- Data Segment: holds global info
-- Stack:
-  - functions are called here
-  - portion that is allocated for a function in here is called Stack Frame
----
 # Important Stuffs
 - Slice :
   - has 3 things -> ptr, len, cap
@@ -47,4 +40,19 @@
   - var s[] int -> empty / nil slice
   - slice underlying array rule: if len == cap and we need to add more elements
     - if cap <= 1024, cap = 2 * cap
-    - else cap += 25% * cap 
+    - else cap += 25% * cap
+  - Reference header. c := s copies only the header, so both share the same underlying array.
+---
+
+# System:
+- RAM:
+	- Code Segment: Holds executable instructions and constants.
+	- Data Segment: Holds global and static variables.
+	- Stack:
+  		- Where function calls, local variables, and parameters live.
+  		- Each function call gets its own portion called a Stack Frame.
+    - Heap;
+  		- A separate region for dynamic memory allocation.
+    	- Managed by the Garbage Collector (GC). 
+      	- Where values "escape" the stack (such as variables captured by closures or data needed beyond a single function's 				lifetime) are stored.
+---
